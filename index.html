@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- =========================================================
+       SEO - Informações para mecanismos de busca e redes sociais
+       ========================================================= -->
+  <title>Plano A | Administradora de Planos de Saúde em Manaus</title>
+  <meta name="description" content="Plano A Administradora de Benefícios. Oferecemos atendimento humanizado e soluções personalizadas em planos de saúde para você, sua família e sua empresa em Manaus-AM.">
+  <meta name="keywords" content="plano de saúde, administradora de benefícios, Manaus, planos empresariais, planos familiares, plano A">
+  <meta name="author" content="Plano A">
+
+  <!-- Compartilhamento em redes sociais (Facebook, WhatsApp) -->
+  <meta property="og:title" content="Plano A | Administradora de Planos de Saúde">
+  <meta property="og:description" content="Cuidar da sua saúde é o nosso plano. Soluções personalizadas com atendimento humanizado.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/logos/logo-azul-horizontal.png">
+
+  <!-- Favicon (ícone da aba do navegador) -->
+  <link rel="icon" type="image/png" href="images/logos/favicon.png">
+  <link rel="apple-touch-icon" href="images/logos/favicon.png">
+
+  <!-- =========================================================
+       FONTES - Poppins do Google Fonts
+       ========================================================= -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- =========================================================
+       CSS - ordem importa! (reset → variables → style → responsive)
+       ========================================================= -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+  <!-- =========================================================
+       HEADER / CABEÇALHO
+       ========================================================= -->
+  <header class="header">
+    <div class="container header__container">
+
+      <!-- Logo (link para o topo) -->
+      <a href="#inicio" class="header__logo" aria-label="Plano A - Página inicial">
+        <img src="images/logos/logo-azul-horizontal.png" alt="Plano A - Administradora de Planos de Saúde">
+      </a>
+
+      <!-- Navegação -->
+      <nav class="header__nav">
+        <ul class="header__menu" role="list">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#planos">Planos</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#faq">Dúvidas</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+
+        <!-- CTA WhatsApp do header (escondido no mobile) -->
+        <a href="https://wa.me/558002450104?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20planos%20de%20saúde."
+           class="btn btn-whatsapp"
+           target="_blank"
+           rel="noopener">
+          <!-- Ícone WhatsApp SVG -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+          </svg>
+          Fale conosco
+        </a>
+
+        <!-- Botão hambúrguer (só aparece no mobile) -->
+        <button class="header__mobile-toggle" aria-label="Abrir menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- =========================================================
+       HERO / BANNER PRINCIPAL
+       ========================================================= -->
+  <section class="hero" id="inicio">
+    <div class="container hero__container">
+
+      <!-- Texto principal -->
+      <div class="hero__texto">
+
+        <!-- Breadcrumb estilo institucional -->
+        <nav class="hero__breadcrumb" aria-label="Você está em:">
+          <a href="#inicio" class="hero__breadcrumb-home" aria-label="Início">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <path d="M9 22V12h6v10"/>
+            </svg>
+          </a>
+          <span class="hero__breadcrumb-separador">›</span>
+          <span class="hero__breadcrumb-atual">Plano A</span>
+        </nav>
+
+        <!-- Overline (rótulo pequeno em caixa alta) -->
+        <p class="hero__overline">Administradora de Planos de Saúde</p>
+
+        <!-- Badge com ícone de verificação -->
+        <div class="hero__badge">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+          </svg>
+          Registro ANS nº 42420-0
+        </div>
+
+        <h1 class="hero__titulo">
+          Cuidar da sua <span>saúde</span> é o nosso plano.
+        </h1>
+
+        <p class="hero__subtitulo">
+          Oferecemos soluções personalizadas e um atendimento humanizado para você, sua família e sua empresa. Parceria com as mais importantes operadoras, com qualidade e preços que cabem no seu bolso.
+        </p>
+
+        <!-- Botões de chamada -->
+        <div class="hero__botoes">
+          <a href="#contato" class="btn btn-primario">
+            Solicitar Cotação
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="https://wa.me/558002450104?text=Olá!%20Quero%20falar%20com%20um%20especialista."
+             class="btn btn-whatsapp"
+             target="_blank"
+             rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+            </svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SOBRE / QUEM SOMOS
+       ========================================================= -->
+  <section class="sobre" id="sobre">
+    <div class="container">
+      <div class="sobre__grid">
+
+        <!-- Imagem/placeholder -->
+        <div class="sobre__imagem anim-fade">
+          <img src="images/placeholders/pessoas/1160.jpg" alt="Equipe Plano A">
+        </div>
+
+        <!-- Conteúdo -->
+        <div class="sobre__conteudo anim-fade">
+          <h2>Sobre a <span>Plano A</span></h2>
+          <p>
+            Somos uma administradora de planos de saúde comprometida com o bem-estar das pessoas. Nossa missão é cuidar de você e da sua família com atendimento humanizado, transparência e soluções personalizadas para cada necessidade.
+          </p>
+          <p>
+            Mais do que planos, oferecemos cuidado e bem-estar contínuos. Trabalhamos em parceria com as principais operadoras do mercado para garantir a melhor cobertura pelo melhor preço.
+          </p>
+
+          <ul class="sobre__lista">
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              Atendimento personalizado e humanizado
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              Parceria com as melhores operadoras do país
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              Registro ANS nº 42420-0 — empresa regularizada
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              Suporte próximo e eficiente em todas as etapas
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       MODALIDADES DE PLANOS
+       ========================================================= -->
+  <section class="planos" id="planos">
+    <div class="container">
+
+      <h2 class="titulo-secao">Encontre o plano ideal para você</h2>
+      <p class="subtitulo-secao">
+        Oferecemos soluções completas em planos de saúde para atender suas necessidades específicas.
+      </p>
+
+      <div class="planos__grid">
+
+        <!-- CARD 1: Individual / Familiar -->
+        <article class="plano-card anim-fade">
+          <div class="plano-card__icone">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+              <circle cx="12" cy="7" r="4"/>
+            </svg>
+          </div>
+          <h3 class="plano-card__titulo">Individual e Familiar</h3>
+          <p class="plano-card__descricao">
+            Proteção personalizada para você e sua família, com as melhores condições do mercado.
+          </p>
+        </article>
+
+        <!-- CARD 2: Empresarial -->
+        <article class="plano-card anim-fade">
+          <div class="plano-card__icone">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <path d="M9 22V12h6v10M3 9h18"/>
+            </svg>
+          </div>
+          <h3 class="plano-card__titulo">Empresarial</h3>
+          <p class="plano-card__descricao">
+            Soluções corporativas com preços especiais para CNPJ e MEI, com gestão simplificada.
+          </p>
+        </article>
+
+        <!-- CARD 3: Por Adesão -->
+        <article class="plano-card anim-fade">
+          <div class="plano-card__icone">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3 class="plano-card__titulo">Por Adesão</h3>
+          <p class="plano-card__descricao">
+            Planos coletivos para profissionais vinculados a entidades de classe, com preços diferenciados.
+          </p>
+        </article>
+
+        <!-- CARD 4: Odontológico -->
+        <article class="plano-card anim-fade">
+          <div class="plano-card__icone">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 2C8 2 5 4 5 8c0 3 1 5 1 9 0 2 1 4 2 4s1-2 2-2h4c1 0 1 2 2 2s2-2 2-4c0-4 1-6 1-9 0-4-3-6-7-6z"/>
+            </svg>
+          </div>
+          <h3 class="plano-card__titulo">Odontológico</h3>
+          <p class="plano-card__descricao">
+            Cobertura completa em odontologia com carência reduzida e atendimento em rede ampla.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       DIFERENCIAIS
+       ========================================================= -->
+  <section class="diferenciais" id="diferenciais">
+    <div class="container">
+
+      <h2 class="titulo-secao">Por que escolher a Plano A?</h2>
+      <p class="subtitulo-secao">
+        Somos especialistas em proteger o que mais importa: sua saúde e a de quem você ama.
+      </p>
+
+      <div class="diferenciais__grid">
+
+        <div class="diferencial anim-fade">
+          <div class="diferencial__icone">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+          <h3 class="diferencial__titulo">Atendimento Humanizado</h3>
+          <p class="diferencial__descricao">
+            Nossa equipe está sempre pronta para oferecer suporte próximo e eficiente.
+          </p>
+        </div>
+
+        <div class="diferencial anim-fade">
+          <div class="diferencial__icone">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 6v6l4 2"/>
+            </svg>
+          </div>
+          <h3 class="diferencial__titulo">Agilidade</h3>
+          <p class="diferencial__descricao">
+            Identificamos o plano mais adequado ao seu perfil em tempo recorde.
+          </p>
+        </div>
+
+        <div class="diferencial anim-fade">
+          <div class="diferencial__icone">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="diferencial__titulo">Melhores Condições</h3>
+          <p class="diferencial__descricao">
+            As melhores condições do mercado para planos individuais, familiares ou empresariais.
+          </p>
+        </div>
+
+        <div class="diferencial anim-fade">
+          <div class="diferencial__icone">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="2" y="3" width="20" height="14" rx="2"/>
+              <path d="M8 21h8M12 17v4"/>
+            </svg>
+          </div>
+          <h3 class="diferencial__titulo">Portal do Cliente</h3>
+          <p class="diferencial__descricao">
+            Gerencie seu plano com facilidade e segurança pelo nosso portal online.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       OPERADORAS PARCEIRAS
+       =========================================================
+       ⚠️ PLACEHOLDER: substitua os textos abaixo por <img> dos logos
+       reais das operadoras. Ex:
+       <div class="operadora"><img src="images/operadoras/bradesco.png" alt="Bradesco Saúde"></div>
+       ========================================================= -->
+  <section class="operadoras">
+    <div class="container">
+
+      <h2 class="titulo-secao">Operadoras Parceiras</h2>
+      <p class="subtitulo-secao">
+        Trabalhamos com as principais operadoras do mercado para oferecer o melhor para você.
+      </p>
+
+      <div class="operadoras__grid">
+
+        <!-- ========== SALV ========== -->
+        <div class="operadora-flip">
+          <div class="operadora-flip__inner">
+            <div class="operadora-flip__frente">
+              <img src="images/placeholders/operadoras/Salv_ Logotipo Escolhido_HORIZONTAL.png" alt="Salv">
+            </div>
+            <div class="operadora-flip__verso">
+              <h4>Salv</h4>
+              <p>Plano de saúde com cobertura completa</p>
+              <ul>
+                <li>✓ Rede credenciada regional</li>
+                <li>✓ Atendimento humanizado</li>
+                <li>✓ Planos personalizados</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========== SELECT ========== -->
+        <div class="operadora-flip">
+          <div class="operadora-flip__inner">
+            <div class="operadora-flip__frente">
+              <img src="images/placeholders/operadoras/select horizontal.png" alt="Select">
+            </div>
+            <div class="operadora-flip__verso">
+              <h4>Select Saúde</h4>
+              <p>Hospitais de ponta e rede premium</p>
+              <ul>
+                <li>✓ Cobertura nacional</li>
+                <li>✓ Rede credenciada ampla</li>
+                <li>✓ Planos familiares</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========== GOCARE ========== -->
+        <div class="operadora-flip">
+          <div class="operadora-flip__inner">
+            <div class="operadora-flip__frente">
+              <img src="images/placeholders/operadoras/GoCare-Logo.png" alt="GoCare">
+            </div>
+            <div class="operadora-flip__verso">
+              <h4>GoCare</h4>
+              <p>Saúde moderna e acessível</p>
+              <ul>
+                <li>✓ Telemedicina inclusa</li>
+                <li>✓ Carência reduzida</li>
+                <li>✓ Atendimento digital</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========== ODONTO GROUP ========== -->
+        <div class="operadora-flip">
+          <div class="operadora-flip__inner">
+            <div class="operadora-flip__frente">
+              <img src="images/placeholders/operadoras/odonto group horizontal.png" alt="Odonto Group">
+            </div>
+            <div class="operadora-flip__verso">
+              <h4>Odonto Group</h4>
+              <p>Saúde bucal completa</p>
+              <ul>
+                <li>✓ Consultas sem carência</li>
+                <li>✓ Rede odontológica ampla</li>
+                <li>✓ Planos acessíveis</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========== TOTAL SAÚDE ========== -->
+        <div class="operadora-flip">
+          <div class="operadora-flip__inner">
+            <div class="operadora-flip__frente">
+              <span class="operadora-flip__texto">Total Saúde</span>
+            </div>
+            <div class="operadora-flip__verso">
+              <h4>Total Saúde</h4>
+              <p>Proteção completa para você</p>
+              <ul>
+                <li>✓ Cobertura ampla</li>
+                <li>✓ Atendimento prioritário</li>
+                <li>✓ Suporte dedicado</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       DEPOIMENTOS
+       ========================================================= -->
+  <section class="depoimentos">
+    <div class="container">
+
+      <h2 class="titulo-secao">O que nossos clientes dizem</h2>
+      <p class="subtitulo-secao">
+        Famílias e empresas que confiam na Plano A para proteger o que mais importa.
+      </p>
+
+      <div class="depoimentos__grid">
+
+        <article class="depoimento anim-fade">
+          <div class="depoimento__aspas">"</div>
+          <div class="depoimento__estrelas">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="depoimento__texto">
+            O atendimento da Plano A foi fundamental para encontrar o plano certo para minha família. O cuidado e a atenção fizeram toda a diferença.
+          </p>
+          <div class="depoimento__autor">
+            <div class="depoimento__avatar">M</div>
+            <div class="depoimento__info">
+              <span class="depoimento__nome">Maria Silva</span>
+              <span class="depoimento__tipo">Cliente Individual</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="depoimento anim-fade">
+          <div class="depoimento__aspas">"</div>
+          <div class="depoimento__estrelas">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="depoimento__texto">
+            Contratei o plano empresarial para minha equipe e fiquei impressionado com a agilidade do atendimento e redes credenciadas. Excelente custo-benefício!
+          </p>
+          <div class="depoimento__autor">
+            <div class="depoimento__avatar">J</div>
+            <div class="depoimento__info">
+              <span class="depoimento__nome">João Santos</span>
+              <span class="depoimento__tipo">Cliente Empresarial</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="depoimento anim-fade">
+          <div class="depoimento__aspas">"</div>
+          <div class="depoimento__estrelas">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="depoimento__texto">
+            Suporte sempre disponível e atendimento personalizado. A Plano A realmente se preocupa com o beneficiário. Muito satisfeita!
+          </p>
+          <div class="depoimento__autor">
+            <div class="depoimento__avatar">A</div>
+            <div class="depoimento__info">
+              <span class="depoimento__nome">Ana Costa</span>
+              <span class="depoimento__tipo">Cliente Familiar</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FAQ - PERGUNTAS FREQUENTES
+       ========================================================= -->
+  <section class="faq" id="faq">
+    <div class="container">
+
+      <h2 class="titulo-secao">Dúvidas Frequentes</h2>
+      <p class="subtitulo-secao">
+        Tire suas dúvidas sobre planos de saúde, carências e coberturas.
+      </p>
+
+      <div class="faq__lista">
+
+        <div class="faq-item">
+          <button class="faq-item__pergunta">
+            <span>Qual a diferença entre plano individual e empresarial?</span>
+            <svg class="faq-item__icone" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="faq-item__resposta">
+            <p>Planos empresariais geralmente têm preços mais competitivos e menos restrições, mas exigem CNPJ ativo e um número mínimo de vidas (normalmente 2). Planos individuais podem ser contratados por qualquer pessoa, mas têm valores mais altos e algumas limitações contratuais.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__pergunta">
+            <span>Como funciona a portabilidade de carências?</span>
+            <svg class="faq-item__icone" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="faq-item__resposta">
+            <p>Se você já tem um plano de saúde há mais de 2 anos, pode migrar para outro sem cumprir novas carências para procedimentos equivalentes. Isso vale para doenças pré-existentes e procedimentos já cobertos no plano anterior.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__pergunta">
+            <span>Posso incluir dependentes no meu plano?</span>
+            <svg class="faq-item__icone" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="faq-item__resposta">
+            <p>Sim, você pode incluir cônjuge, filhos, enteados e outros dependentes conforme as regras de cada operadora. Os valores são calculados por faixa etária. Consulte um de nossos especialistas para simular.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__pergunta">
+            <span>Como funciona o atendimento de urgência e emergência?</span>
+            <svg class="faq-item__icone" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="faq-item__resposta">
+            <p>Atendimentos de urgência e emergência têm cobertura imediata ou com carência máxima de 24h na maioria dos planos. Isso inclui situações que oferecem risco de vida ou podem causar danos irreversíveis à saúde.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__pergunta">
+            <span>Posso cancelar o plano quando quiser?</span>
+            <svg class="faq-item__icone" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="faq-item__resposta">
+            <p>Sim, você pode cancelar seu plano individual a qualquer momento. Para planos empresariais, é necessário seguir as regras do contrato. Recomendamos sempre manter um plano ativo para evitar carências em uma nova contratação.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FORMULÁRIO DE COTAÇÃO
+       ========================================================= -->
+  <section class="formulario" id="contato">
+    <div class="container formulario__container">
+
+      <!-- Texto do lado esquerdo -->
+      <div class="formulario__texto">
+        <h2>Receba sua <span>cotação gratuita</span></h2>
+        <p>
+          Preencha o formulário ao lado e nossa equipe entrará em contato para encontrar o plano ideal para você ou sua empresa.
+        </p>
+
+        <ul class="formulario__beneficios">
+          <li>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+            Atendimento rápido e personalizado
+          </li>
+          <li>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+            Simulação sem compromisso
+          </li>
+          <li>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+            Acompanhamento completo pós-venda
+          </li>
+          <li>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+            Empresa regularizada pela ANS
+          </li>
+        </ul>
+      </div>
+
+      <!-- Card do formulário -->
+      <div class="formulario__card">
+        <h3>Solicite sua cotação</h3>
+        <p>Preencha os campos abaixo. Retornaremos em até 24 horas.</p>
+
+        <form id="form-cotacao" novalidate>
+
+          <div class="campo">
+            <label for="nome">Nome completo <span class="obrigatorio">*</span></label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+            <span class="campo__erro"></span>
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail <span class="obrigatorio">*</span></label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+            <span class="campo__erro"></span>
+          </div>
+
+          <div class="campo">
+            <label for="telefone">Telefone / WhatsApp <span class="obrigatorio">*</span></label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(92) 98765-4321" required>
+            <span class="campo__erro"></span>
+          </div>
+
+          <div class="campo">
+            <label for="tipoPlano">Tipo de plano <span class="obrigatorio">*</span></label>
+            <select id="tipoPlano" name="tipoPlano" required>
+              <option value="">Selecione uma opção</option>
+              <option value="individual">Individual / Familiar</option>
+              <option value="empresarial">Empresarial (CNPJ/MEI)</option>
+              <option value="adesao">Por Adesão</option>
+              <option value="odontologico">Odontológico</option>
+            </select>
+            <span class="campo__erro"></span>
+          </div>
+
+          <div class="campo">
+            <label for="mensagem">Mensagem (opcional)</label>
+            <textarea id="mensagem" name="mensagem" placeholder="Conte um pouco sobre o que você procura..."></textarea>
+            <span class="campo__erro"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primario">
+            Solicitar Cotação
+          </button>
+
+          <div class="formulario__sucesso">
+            ✓ Solicitação enviada! Entraremos em contato em breve.
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+
+        <!-- Coluna 1: logo + descrição -->
+        <div class="footer__coluna">
+          <div class="footer__logo">
+            <img src="images/logos/logo-branca-horizontal.png" alt="Plano A">
+          </div>
+          <p class="footer__descricao">
+            Administradora de planos de saúde comprometida com o bem-estar de famílias e empresas. Atendimento humanizado e soluções personalizadas.
+          </p>
+          <a href="#" class="footer__ans">
+            <img src="images/logos/selo-ans.png" alt="Registro ANS nº 42420-0">
+          </a>
+        </div>
+
+        <!-- Coluna 2: navegação -->
+        <div class="footer__coluna">
+          <h4>Navegação</h4>
+          <ul class="footer__lista" role="list">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#planos">Planos</a></li>
+            <li><a href="#diferenciais">Diferenciais</a></li>
+            <li><a href="#faq">Dúvidas</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+
+        <!-- Coluna 3: planos -->
+        <div class="footer__coluna">
+          <h4>Nossos Planos</h4>
+          <ul class="footer__lista" role="list">
+            <li><a href="#planos">Individual e Familiar</a></li>
+            <li><a href="#planos">Empresarial</a></li>
+            <li><a href="#planos">Por Adesão</a></li>
+            <li><a href="#planos">Odontológico</a></li>
+          </ul>
+        </div>
+
+        <!-- Coluna 4: contato -->
+        <div class="footer__coluna">
+          <h4>Contato</h4>
+          <ul class="footer__contato" role="list">
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>Porto Velho - RO<br></span>
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>0800-245-0104</span>
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <path d="M22 6l-10 7L2 6"/>
+              </svg>
+              <span>contato@admplanoa.com</span>
+            </li>
+          </ul>
+
+          <!-- Redes sociais -->
+          <div class="footer__redes">
+            <a href="#" class="footer__rede" aria-label="Instagram" target="_blank" rel="noopener">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/>
+              </svg>
+            </a>
+            <a href="#" class="footer__rede" aria-label="Facebook" target="_blank" rel="noopener">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+            <a href="https://wa.me/558002450104" class="footer__rede" aria-label="WhatsApp" target="_blank" rel="noopener">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Direitos autorais -->
+    <div class="footer__bottom">
+      <div class="container">
+        <p>© 2026 Plano A Administradora de Planos de Saúde. Todos os direitos reservados. | CNPJ:  56.197.223/0001-45 | Registro ANS nº 42420-0</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       BOTÃO FLUTUANTE WHATSAPP
+       ========================================================= -->
+  <a href="https://wa.me/558002450104?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20planos%20de%20saúde."
+     class="whatsapp-float"
+     target="_blank"
+     rel="noopener"
+     aria-label="Falar no WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+    </svg>
+  </a>
+
+  <!-- =========================================================
+       BOTÃO VOLTAR AO TOPO
+       ========================================================= -->
+  <button class="voltar-topo" aria-label="Voltar ao topo">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <!-- =========================================================
+       JAVASCRIPT
+       ========================================================= -->
+  <script src="js/main.js"></script>
+</body>
+</html>

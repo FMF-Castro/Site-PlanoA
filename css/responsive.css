@@ -1,0 +1,280 @@
+/* ================================================================
+   RESPONSIVE.CSS - Adaptações para tablet e mobile
+   ================================================================
+   Os estilos aqui sobrescrevem os estilos base em telas menores.
+   Usamos abordagem "desktop first" porque o site já foi desenhado
+   para desktop no style.css.
+   ================================================================ */
+
+/* ================================================================
+   TABLET - até 1024px (tablets em paisagem)
+   ================================================================ */
+@media (max-width: 1024px) {
+
+  /* Reduz título principal do hero */
+  .hero__titulo {
+    font-size: var(--fs-4xl);
+  }
+
+  /* Reduz títulos de seção */
+  .titulo-secao,
+  .sobre__conteudo h2,
+  .formulario__texto h2 {
+    font-size: var(--fs-3xl);
+  }
+
+  /* Planos passam de 4 colunas para 2 */
+  .planos__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Diferenciais passam de 4 para 2 */
+  .diferenciais__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Operadoras passam de 6 para 3 */
+  .operadoras__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Depoimentos passam de 3 para 2 */
+  .depoimentos__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Footer passa de 4 colunas para 2 */
+  .footer__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Ocupa 2 colunas (a primeira, com logo + descrição) */
+  .footer__coluna:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ================================================================
+   MOBILE - até 768px (celulares)
+   ================================================================ */
+@media (max-width: 768px) {
+
+  /* Reduz padding das seções */
+  section {
+    padding: var(--espaco-2xl) 0;
+  }
+
+  /* Título de seção menor */
+  .titulo-secao,
+  .sobre__conteudo h2,
+  .formulario__texto h2 {
+    font-size: var(--fs-2xl);
+  }
+
+  .subtitulo-secao {
+    font-size: var(--fs-base);
+    margin-bottom: var(--espaco-xl);
+  }
+
+  /* ---------- HEADER MOBILE ---------- */
+  .header__logo img {
+    height: 40px;
+  }
+
+  /* Esconde o menu horizontal, mostra o botão hambúrguer */
+  .header__menu {
+    display: none;
+  }
+
+  .header__mobile-toggle {
+    display: flex;
+  }
+
+  /* CTA do header escondido no mobile (WhatsApp flutuante cobre essa função) */
+  .header__nav .btn {
+    display: none;
+  }
+
+  /* Menu mobile aberto (controlado via JS) */
+  .header__menu.aberto {
+    display: flex;
+    position: fixed;
+    top: var(--altura-header);
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--cor-branco);
+    flex-direction: column;
+    padding: var(--espaco-xl);
+    gap: var(--espaco-md);
+    box-shadow: var(--sombra-lg);
+    z-index: var(--z-menu);
+    animation: deslizarBaixo 0.3s ease;
+  }
+
+  .header__menu.aberto a {
+    font-size: var(--fs-lg);
+    padding: var(--espaco-xs) 0;
+    border-bottom: 1px solid var(--cor-cinza-medio);
+  }
+
+  @keyframes deslizarBaixo {
+    from { opacity: 0; transform: translateY(-10px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ---------- HERO MOBILE ---------- */
+  .hero {
+    min-height: auto;
+    padding: var(--espaco-2xl) 0;
+  }
+
+  .hero__container {
+    grid-template-columns: 1fr;
+    gap: var(--espaco-xl);
+    text-align: center;
+  }
+
+  .hero__titulo {
+    font-size: var(--fs-3xl);
+  }
+
+  .hero__subtitulo {
+    font-size: var(--fs-base);
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero__botoes {
+    justify-content: center;
+  }
+
+  .hero__botoes .btn {
+    flex: 1;
+    min-width: 140px;
+  }
+
+  /* Stats empilham verticalmente */
+  .hero__stats {
+    justify-content: center;
+    gap: var(--espaco-md);
+    flex-wrap: wrap;
+  }
+
+  .hero__card {
+    max-width: 100%;
+  }
+
+  /* ---------- SOBRE MOBILE ---------- */
+  .sobre__grid {
+    grid-template-columns: 1fr;
+    gap: var(--espaco-lg);
+  }
+
+  /* Inverte ordem: texto primeiro, imagem depois */
+  .sobre__imagem {
+    order: 2;
+  }
+
+  /* ---------- PLANOS MOBILE ---------- */
+  .planos__grid {
+    grid-template-columns: 1fr;
+    gap: var(--espaco-sm);
+  }
+
+  /* ---------- DIFERENCIAIS MOBILE ---------- */
+  .diferenciais__grid {
+    grid-template-columns: 1fr;
+    gap: var(--espaco-md);
+  }
+
+  /* ---------- OPERADORAS MOBILE ---------- */
+  .operadoras__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* ---------- DEPOIMENTOS MOBILE ---------- */
+  .depoimentos__grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* ---------- FORMULÁRIO MOBILE ---------- */
+  .formulario__container {
+    grid-template-columns: 1fr;
+    gap: var(--espaco-xl);
+  }
+
+  .formulario__card {
+    padding: var(--espaco-md);
+  }
+
+  /* ---------- FOOTER MOBILE ---------- */
+  .footer__grid {
+    grid-template-columns: 1fr;
+    gap: var(--espaco-lg);
+    text-align: center;
+  }
+
+  .footer__coluna:first-child {
+    grid-column: auto;
+  }
+
+  .footer__descricao {
+    max-width: 100%;
+  }
+
+  .footer__contato li {
+    justify-content: center;
+  }
+
+  .footer__redes {
+    justify-content: center;
+  }
+
+  /* ---------- BOTÕES FLUTUANTES MOBILE ---------- */
+  .whatsapp-float {
+    width: 54px;
+    height: 54px;
+    bottom: 16px;
+    right: 16px;
+  }
+
+  .whatsapp-float svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .voltar-topo {
+    width: 42px;
+    height: 42px;
+    bottom: 82px;
+    right: 16px;
+  }
+}
+
+/* ================================================================
+   MOBILE PEQUENO - até 480px (celulares pequenos)
+   ================================================================ */
+@media (max-width: 480px) {
+
+  .container {
+    padding: 0 var(--espaco-sm);
+  }
+
+  .hero__titulo {
+    font-size: var(--fs-2xl);
+  }
+
+  .btn {
+    padding: 0.75rem 1.25rem;
+    font-size: var(--fs-sm);
+  }
+
+  .hero__stat-numero {
+    font-size: var(--fs-2xl);
+  }
+
+  .operadoras__grid {
+    grid-template-columns: 1fr;
+  }
+}
